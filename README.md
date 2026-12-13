@@ -1,7 +1,7 @@
 
 # Hi, I'm Abhi Sharma 👋
 
-### Python Backend Developer | Full-Stack Developer | Applied AI/ML Engineer
+### Python Developer | Full-Stack Developer | Applied AI/ML Engineer
 
 I am a Computer Science graduate specializing in Artificial Intelligence, interested in building scalable backend systems, full-stack applications, and practical AI-powered solutions.
 
@@ -15,7 +15,7 @@ I enjoy solving real-world problems through clean code, well-designed APIs, data
 - 💻 Interested in Python Backend and Full-Stack Development
 - 🤖 Exploring Machine Learning, Deep Learning, and Generative AI
 - 🔧 Building REST APIs, database-driven applications, and AI tools
-- 🌱 Currently improving my skills in system design, backend engineering, and applied AI
+- 🌱 Currently improving my skills in system design, and applied AI
 - 🎯 Open to entry-level Software Developer, Python Developer, and AI/ML opportunities
 
 ---
