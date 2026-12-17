@@ -1,0 +1,82 @@
+{
+  "username": "itsAbhisharma2905",
+  "name": "Abhi Sharma",
+  "accent": "#d7ff3c",
+  "roles": [
+    "Applied AI/ML engineer",
+    "Python developer",
+    "full-stack"
+  ],
+  "chips": [
+    "@itsAbhisharma2905",
+    "open to entry-level roles"
+  ],
+  "headlines": [
+    "I build practical AI-powered tools.",
+    "NLP, computer vision and accessibility projects.",
+    "Backends in Python, frontends in React."
+  ],
+  "about": "Computer Science graduate specializing in Artificial Intelligence. I build REST APIs, database-driven apps and AI tools, from medical report analysis to voice-enabled accessibility.",
+  "now": "improving at system design and applied AI.",
+  "links": [
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/abhi-sharma",
+      "url": "https://www.linkedin.com/in/abhi-sharma-708868290/"
+    },
+    {
+      "kind": "website",
+      "label": "Portfolio",
+      "handle": "MyPortfolio",
+      "url": "https://itsabhisharma2905.github.io/MyPortfolio/"
+    },
+    {
+      "kind": "github",
+      "label": "GitHub",
+      "handle": "itsAbhisharma2905",
+      "url": "https://github.com/itsAbhisharma2905"
+    }
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {
+      "repo": "AccessAI-AI-Powered-Web-Accessibility-Assistant",
+      "description": "Voice-enabled AI assistant prototype for accessible web interaction.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a"
+    },
+    {
+      "repo": "Medical-Report-Analyzer-using-NLP-ML",
+      "description": "Medical document processing with OCR extraction and report analysis.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "UniCorn",
+      "description": "Local-first AI assistant with LLM, RAG and conversational memory.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "HOS_Routepilot",
+      "description": "Route-planning app built with Django REST and React + TypeScript.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    }
+  ],
+  "tools": [
+    "py",
+    "java",
+    "js",
+    "ts",
+    "fastapi",
+    "django",
+    "react",
+    "nodejs",
+    "tensorflow",
+    "pytorch",
+    "opencv",
+    "docker"
+  ]
+}
